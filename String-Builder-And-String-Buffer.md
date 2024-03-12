@@ -38,7 +38,8 @@ class StringBufferExample{
         StringBuffer sb=new StringBuffer("Hello ");  
         sb.append("Java");
         System.out.println(sb);4.
-
+}
+```
 
 
 
